@@ -1,0 +1,23 @@
+# 🔐 Backend Environment Variables (Railway)
+
+Copy these EXACTLY into Railway → Variables tab:
+
+```
+PORT=5000
+NODE_ENV=production
+JWT_SECRET=oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=
+FRONTEND_URL=https://your-frontend.vercel.app
+SUPABASE_URL=your-supabase-project-url
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+SUPABASE_ANON_KEY=your-anon-key
+LLM_API_URL=https://api.deepseek.com/chat/completions
+LLM_API_KEY=sk-84b78e39161d49e081bb04d0fcc99fd9
+LLM_MODEL=deepseek-chat
+```
+
+## 📝 Instructions:
+1. Go to Railway dashboard → Your Project → Variables tab
+2. Click "New Variable" for each one
+3. Copy-paste each line exactly as shown above
+4. Replace `your-supabase-project-url`, `your-service-role-key`, `your-anon-key` with your actual Supabase values
+5. Replace `your-frontend.vercel.app` with your actual Vercel URL (after frontend deploys)
