@@ -3,14 +3,13 @@ services:
     name: onboarding-backend
     env: node
     plan: free  # Free tier
-    buildCommand: npm ci && npm run build
+    buildCommand: npm install && npm run build
     startCommand: npm start
-    rootDir: backend
     envVars:
       - key: NODE_ENV
         value: production
       - key: PORT
-        value: 10000
+        sync: false  # Let Render assign port automatically
     healthCheckPath: /api/health
     # Auto-sleep after 15 min inactivity (free tier behavior)
     # First request after sleep takes ~30 seconds (cold start)

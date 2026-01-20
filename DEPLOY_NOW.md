@@ -4,6 +4,8 @@
 
 This is the easiest and most reliable option for your stack.
 
+> **💡 Looking for alternatives to Railway?** Check out `BACKEND_DEPLOYMENT_OPTIONS.md` for Render, Fly.io, DigitalOcean, Cyclic, Koyeb, and more!
+
 ---
 
 ## 📋 Pre-Deployment Checklist
@@ -35,9 +37,9 @@ PORT=5000
 NODE_ENV=production
 JWT_SECRET=oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=
 FRONTEND_URL=https://your-frontend.vercel.app
-SUPABASE_URL=your-supabase-project-url
-SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
-SUPABASE_ANON_KEY=your-anon-key
+SUPABASE_URL=https://wonwqeovmnwikofnewjv.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_secret_KdvxcJUdLMFPpu_nRGIh2Q_YrAXqAUr
+SUPABASE_ANON_KEY=sb_publishable_P-ybaJXnBB86e2B8pvUERw_Hf3HMS5R
 LLM_API_URL=https://api.deepseek.com/chat/completions
 LLM_API_KEY=sk-84b78e39161d49e081bb04d0fcc99fd9
 LLM_MODEL=deepseek-chat
@@ -118,9 +120,9 @@ PORT=5000
 NODE_ENV=production
 JWT_SECRET=oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=
 FRONTEND_URL=https://your-app.vercel.app
-SUPABASE_URL=https://xxxxx.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
-SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+SUPABASE_URL=https://wonwqeovmnwikofnewjv.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_secret_KdvxcJUdLMFPpu_nRGIh2Q_YrAXqAUr
+SUPABASE_ANON_KEY=sb_publishable_P-ybaJXnBB86e2B8pvUERw_Hf3HMS5R
 LLM_API_URL=https://api.deepseek.com/chat/completions
 LLM_API_KEY=sk-84b78e39161d49e081bb04d0fcc99fd9
 LLM_MODEL=deepseek-chat

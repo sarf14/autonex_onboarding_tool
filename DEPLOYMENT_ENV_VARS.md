@@ -9,9 +9,9 @@ PORT=5000
 NODE_ENV=production
 JWT_SECRET=oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=
 FRONTEND_URL=https://your-frontend.vercel.app
-SUPABASE_URL=https://your-project-id.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-service-role-key-here
-SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-anon-key-here
+SUPABASE_URL=https://wonwqeovmnwikofnewjv.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_secret_KdvxcJUdLMFPpu_nRGIh2Q_YrAXqAUr
+SUPABASE_ANON_KEY=sb_publishable_P-ybaJXnBB86e2B8pvUERw_Hf3HMS5R
 LLM_API_URL=https://api.deepseek.com/chat/completions
 LLM_API_KEY=sk-84b78e39161d49e081bb04d0fcc99fd9
 LLM_MODEL=deepseek-chat
@@ -23,15 +23,9 @@ LLM_MODEL=deepseek-chat
 2. **NODE_ENV**: `production` (fixed)
 3. **JWT_SECRET**: `oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=` (already provided)
 4. **FRONTEND_URL**: Update after Vercel deployment (e.g., `https://your-app.vercel.app`)
-5. **SUPABASE_URL**: 
-   - Go to Supabase Dashboard → Settings → API
-   - Copy "Project URL"
-6. **SUPABASE_SERVICE_ROLE_KEY**: 
-   - Go to Supabase Dashboard → Settings → API
-   - Copy "service_role" key (secret, starts with `eyJhbGci...`)
-7. **SUPABASE_ANON_KEY**: 
-   - Go to Supabase Dashboard → Settings → API
-   - Copy "anon" key (public, starts with `eyJhbGci...`)
+5. **SUPABASE_URL**: `https://wonwqeovmnwikofnewjv.supabase.co` (already configured)
+6. **SUPABASE_SERVICE_ROLE_KEY**: `sb_secret_KdvxcJUdLMFPpu_nRGIh2Q_YrAXqAUr` (already configured)
+7. **SUPABASE_ANON_KEY**: `sb_publishable_P-ybaJXnBB86e2B8pvUERw_Hf3HMS5R` (already configured)
 8. **LLM_API_URL**: `https://api.deepseek.com/chat/completions` (fixed)
 9. **LLM_API_KEY**: `sk-84b78e39161d49e081bb04d0fcc99fd9` (already provided)
 10. **LLM_MODEL**: `deepseek-chat` (fixed)
@@ -63,9 +57,9 @@ PORT=5000
 NODE_ENV=production
 JWT_SECRET=oM9CqH9cFYlrEPuFP/YiaNa1Z8dbbRIM1gd9abJnMao=
 FRONTEND_URL=https://your-frontend.vercel.app
-SUPABASE_URL=your-supabase-url-here
-SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
-SUPABASE_ANON_KEY=your-anon-key-here
+SUPABASE_URL=https://wonwqeovmnwikofnewjv.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_secret_KdvxcJUdLMFPpu_nRGIh2Q_YrAXqAUr
+SUPABASE_ANON_KEY=sb_publishable_P-ybaJXnBB86e2B8pvUERw_Hf3HMS5R
 LLM_API_URL=https://api.deepseek.com/chat/completions
 LLM_API_KEY=sk-84b78e39161d49e081bb04d0fcc99fd9
 LLM_MODEL=deepseek-chat

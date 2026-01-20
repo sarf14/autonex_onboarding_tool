@@ -37,3 +37,15 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #0056B3, #007BFF);
 }
+
+/* Pulse animation for timer warning */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}

@@ -169,68 +169,6 @@ export default function DashboardPage() {
             }}>ONBOARDING</div>
           </div>
           <div style={{ display: 'flex', gap: '15px' }}>
-            <button style={{
-              padding: '12px 28px',
-              background: 'linear-gradient(135deg, #007BFF, #0056B3)',
-              border: 'none',
-              color: '#fff',
-              fontWeight: 700,
-              cursor: 'pointer',
-              borderRadius: '50px',
-              transition: 'all 0.3s',
-              boxShadow: '0 5px 15px rgba(131, 56, 236, 0.4)'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = 'translateY(-3px)';
-              e.currentTarget.style.boxShadow = '0 10px 25px rgba(131, 56, 236, 0.6)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = 'translateY(0)';
-              e.currentTarget.style.boxShadow = '0 5px 15px rgba(131, 56, 236, 0.4)';
-            }}
-            >Dashboard</button>
-            <button style={{
-              padding: '12px 28px',
-              background: 'linear-gradient(135deg, #007BFF, #0056B3)',
-              border: 'none',
-              color: '#fff',
-              fontWeight: 700,
-              cursor: 'pointer',
-              borderRadius: '50px',
-              transition: 'all 0.3s',
-              boxShadow: '0 5px 15px rgba(131, 56, 236, 0.4)'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = 'translateY(-3px)';
-              e.currentTarget.style.boxShadow = '0 10px 25px rgba(131, 56, 236, 0.6)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = 'translateY(0)';
-              e.currentTarget.style.boxShadow = '0 5px 15px rgba(131, 56, 236, 0.4)';
-            }}
-            >Progress</button>
-            <button 
-              onClick={() => router.push('/chat')}
-              style={{
-                padding: '12px 28px',
-                background: 'linear-gradient(135deg, #007BFF, #0056B3)',
-                border: 'none',
-                color: '#fff',
-                fontWeight: 700,
-                cursor: 'pointer',
-                borderRadius: '50px',
-                transition: 'all 0.3s',
-                boxShadow: '0 5px 15px rgba(131, 56, 236, 0.4)'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-3px)';
-                e.currentTarget.style.boxShadow = '0 10px 25px rgba(131, 56, 236, 0.6)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 5px 15px rgba(131, 56, 236, 0.4)';
-              }}
-            >💬 Support Chat</button>
             <button 
               onClick={logout}
               style={{

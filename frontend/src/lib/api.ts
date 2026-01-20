@@ -2,6 +2,15 @@ import axios from 'axios';
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
 
+// Log API configuration on client side (for debugging)
+if (typeof window !== 'undefined') {
+  console.log('🔧 API Configuration:', {
+    apiUrl: API_URL,
+    envVarSet: !!process.env.NEXT_PUBLIC_API_URL,
+    isLocalhost: API_URL.includes('localhost') || API_URL.includes('127.0.0.1'),
+  });
+}
+
 const api = axios.create({
   baseURL: API_URL,
   headers: {
@@ -45,7 +54,25 @@ api.interceptors.response.use(
         }
       }
     }
-    // Silently handle network errors - don't spam console
+    
+    // Log network errors with helpful debugging info
+    if (error.code === 'ERR_NETWORK' || error.message === 'Network Error') {
+      console.error('🌐 Network Error Details:', {
+        message: error.message,
+        code: error.code,
+        url: error.config?.url,
+        baseURL: error.config?.baseURL,
+        fullURL: error.config?.baseURL ? `${error.config.baseURL}${error.config.url}` : error.config?.url,
+        apiUrl: API_URL,
+        timestamp: new Date().toISOString(),
+      });
+      console.error('💡 Troubleshooting:', {
+        'Is backend running?': 'Check if backend is accessible',
+        'API URL configured?': API_URL !== 'http://localhost:5000/api' ? 'Yes' : 'No - using default localhost',
+        'Environment variable': process.env.NEXT_PUBLIC_API_URL || 'NOT SET - using default',
+      });
+    }
+    
     return Promise.reject(error);
   }
 );
